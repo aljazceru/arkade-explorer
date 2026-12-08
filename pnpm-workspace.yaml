@@ -1,7 +1,9 @@
 allowBuilds:
-    esbuild: true
+  esbuild: true
 minimumReleaseAgeExclude:
-    - "@arkade-os/sdk@0.4.45"
+  - "@arkade-os/sdk@0.4.45"
 onlyBuiltDependencies:
-    - "@arkade-os/sdk"
-    - "esbuild"
+  - "@arkade-os/sdk"
+  - "esbuild"
+overrides:
+  ws@>=8.0.0 <8.23.0: '>=8.23.0'
